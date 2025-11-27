@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Image & Word — Tailwind HTML5 Example</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="description" content="A simple responsive page that pairs images with words using HTML5 and Tailwind CSS." />
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+  <header class="bg-white shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-6 flex items-center justify-between">
+      <h1 class="text-2xl font-extrabold tracking-tight">Image & Word Gallery</h1>
+      <nav class="text-sm text-gray-600">
+        <a href="#gallery" class="hover:underline">Gallery</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-10">
+    <section class="mb-10">
+      <div class="rounded-lg overflow-hidden bg-gradient-to-r from-indigo-600 to-sky-500 p-6 text-white">
+        <h2 class="text-3xl font-bold">Pair images with words</h2>
+        <p class="mt-2 opacity-90">A simple demo page that shows images with overlaid words and accessible captions. Resize your browser to see responsive behavior.</p>
+      </div>
+    </section>
+
+    <section id="gallery" class="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+      <!-- Card 1 -->
+      <figure class="relative group rounded-xl overflow-hidden shadow-lg bg-white">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=60" alt="Mountain landscape" class="w-full h-72 object-cover transform transition duration-500 group-hover:scale-105" />
+        <figcaption class="absolute left-4 bottom-4 bg-black/50 backdrop-blur-sm text-white rounded-md px-3 py-2">
+          <h3 class="text-lg font-semibold">Mountain</h3>
+          <p class="text-sm opacity-90">Strength • Calm</p>
+        </figcaption>
+      </figure>
+
+      <!-- Card 2 -->
+      <figure class="relative group rounded-xl overflow-hidden shadow-lg bg-white">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=60" alt="Ocean waves" class="w-full h-72 object-cover transform transition duration-500 group-hover:scale-105" />
+        <figcaption class="absolute left-4 bottom-4 bg-white/80 text-slate-900 rounded-md px-3 py-2">
+          <h3 class="text-lg font-semibold">Ocean</h3>
+          <p class="text-sm">Flow • Depth</p>
+        </figcaption>
+      </figure>
+
+      <!-- Card 3 -->
+      <figure class="relative group rounded-xl overflow-hidden shadow-lg bg-white">
+        <img src="https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?auto=format&fit=crop&w=1200&q=60" alt="Forest path" class="w-full h-72 object-cover transform transition duration-500 group-hover:scale-105" />
+        <figcaption class="absolute left-4 bottom-4 bg-indigo-600/80 text-white rounded-md px-3 py-2">
+          <h3 class="text-lg font-semibold">Forest</h3>
+          <p class="text-sm">Grow • Breathe</p>
+        </figcaption>
+      </figure>
+
+      <!-- Card 4: Large word overlay -->
+      <figure class="relative group rounded-xl overflow-hidden shadow-lg bg-white">
+        <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=1200&q=60" alt="Sunset city" class="w-full h-72 object-cover" />
+        <div class="absolute inset-0 flex items-center justify-center">
+          <span class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white drop-shadow-lg">IMAGINE</span>
+        </div>
+        <figcaption class="absolute left-4 bottom-4 bg-black/40 text-white rounded-md px-3 py-2">
+          <p class="text-sm">A big word on the image</p>
+        </figcaption>
+      </figure>
+
+      <!-- Card 5: Word aside image -->
+      <figure class="flex flex-col sm:flex-row items-stretch gap-4 rounded-xl overflow-hidden shadow-lg bg-white">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=60" alt="Cup of coffee" class="w-full sm:w-1/2 h-48 object-cover" />
+        <figcaption class="p-6 flex-1 flex flex-col justify-center">
+          <h3 class="text-2xl font-bold">Coffee</h3>
+          <p class="mt-2 text-gray-600">Warm • Focus</p>
+        </figcaption>
+      </figure>
+
+      <!-- Card 6: Caption & accessible description -->
+      <figure class="relative group rounded-xl overflow-hidden shadow-lg bg-white">
+        <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=1200&q=60" alt="City skyline at night" class="w-full h-72 object-cover" />
+        <figcaption class="absolute left-4 bottom-4 bg-white/90 text-slate-900 rounded-md px-3 py-2">
+          <h3 class="text-lg font-semibold">City</h3>
+          <p class="text-sm">Lights • Movement</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="mt-8">
+      <div class="prose max-w-none">
+        <h3>How to use</h3>
+        <ul>
+          <li>Save this file as <code>index.html</code> and open it in your browser.</li>
+          <li>To change images, replace the <code>src</code> URLs on the <code>&lt;img&gt;</code> tags.</li>
+          <li>To change the big overlay word, edit the large <code>IMAGINE</code> text inside the fourth card.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t bg-white mt-12">
+    <div class="max-w-6xl mx-auto px-4 py-6 text-sm text-gray-500">Made with ❤️ — Tailwind + HTML5</div>
+  </footer>
+</body>
+</html>
